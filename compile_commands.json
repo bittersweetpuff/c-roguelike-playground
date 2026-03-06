@@ -1,0 +1,40 @@
+[
+  {
+    "file": "src/main.c",
+    "arguments": [
+      "gcc",
+      "src/main.c",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-D_GNU_SOURCE",
+      "-Iexternal/raylib/src",
+      "-Iexternal/flecs/distr",
+      "-Isrc",
+      "-o",
+      "build/game"
+    ],
+    "directory": "/home/cookie/Dokumenty/Coding/Repos/c-roguelike-playground",
+    "output": "build/game"
+  },
+  {
+    "file": "external/flecs/distr/flecs.c",
+    "arguments": [
+      "gcc",
+      "external/flecs/distr/flecs.c",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-D_GNU_SOURCE",
+      "-Iexternal/raylib/src",
+      "-Iexternal/flecs/distr",
+      "-Isrc",
+      "-o",
+      "build/game"
+    ],
+    "directory": "/home/cookie/Dokumenty/Coding/Repos/c-roguelike-playground",
+    "output": "build/game"
+  }
+]
