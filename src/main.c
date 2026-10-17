@@ -13,7 +13,7 @@ int main(void)
 
         BeginDrawing();
         ClearBackground(BLACK);
-        DrawText("It works!", 20, 20, 20, RAYWHITE);
+        DrawText("Hello my dear roguelike", 20, 20, 20, RAYWHITE);
         EndDrawing();
     }
 

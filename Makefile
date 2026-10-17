@@ -27,9 +27,13 @@ $(OBJ): $(SRC)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 
-all: $(OBJ) $(FLECS_OBJ)
+raylib:
+	$(MAKE) -C external/raylib/src PLATFORM=PLATFORM_DESKTOP
+
+
+all: raylib $(OBJ) $(FLECS_OBJ)
 	mkdir -p build
-	$(CC) $^ -o $(OUT) $(LDFLAGS)
+	$(CC) $(OBJ) $(FLECS_OBJ) -o $(OUT) $(LDFLAGS)
 
 run: all
 	./$(OUT)
