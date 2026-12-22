@@ -1,6 +1,6 @@
 CC = gcc
 
-CFLAGS = -std=c99 -Wall -Wextra -g -D_GNU_SOURCE \
+CFLAGS = -std=c11 -Wall -Wextra -g -D_GNU_SOURCE \
     -Iexternal/raylib/src \
     -Iexternal/flecs/distr \
     -Isrc
